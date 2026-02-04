@@ -1,63 +1,27 @@
-'use client';
+// components/ProductivityChart.tsx
+interface Props {
+  className?: string;
+}
 
-import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  CartesianGrid,
-  Tooltip,
-  ResponsiveContainer,
-  LineChart,
-  Line,
-  Legend
-} from 'recharts'
-
-const data = [
-  { day: 'Mon', tasks: 4, minutes: 120 },
-  { day: 'Tue', tasks: 2, minutes: 90 },
-  { day: 'Wed', tasks: 6, minutes: 150 },
-  { day: 'Thu', tasks: 3, minutes: 60 },
-  { day: 'Fri', tasks: 5, minutes: 180 },
-  { day: 'Sat', tasks: 1, minutes: 45 },
-  { day: 'Sun', tasks: 0, minutes: 0 }
-]
-
-export default function ProductivityChart({ className = '' }: { className?: string }) {
+export default function ProductivityChart({ className }: Props) {
   return (
-    <div className={`bg-white p-4 rounded-xl shadow-md ${className}`}>
-      <h2 className="text-lg font-semibold mb-4 text-gray-800">Productivity List</h2>
-      
-
-      <div className="w-full" style={{height:'220px'}}>
-        <ResponsiveContainer width="100%" height="100%">
-        <LineChart data={data}>
-          <XAxis dataKey="day" />
-          <YAxis />
-
-          <Tooltip />
-          <Legend />
-
-          {/* Minutes Bar */}
-          {/* Tasks Bar */}
-          <Bar yAxisId="left" dataKey="tasks" fill='#3b82f6' name="Tasks Completed" radius={[4, 4, 0, 0]}/>
-
-          {/* Time Line */}
-          <Line
-            type="monotone"
-            dataKey="tasks"
-            stroke="#3b82f6"
-            strokeWidth={2}
-            name="Tasks Completed"
-            dot={{ r: 4 }}
-            activeDot={{ r: 6 }}
-            strokeDasharray="5 5" // ← makes the line dotted
-          />
-        </LineChart>
-      </ResponsiveContainer>
+    <div className={`glass-panel p-6 ${className} flex flex-col`}>
+      <div className="flex items-center justify-between mb-6">
+        <div>
+          <h3 className="text-lg font-bold text-white">Análisis de Productividad</h3>
+          <p className="text-xs text-slate-500 font-medium">Datos actualizados hace 5 min</p>
+        </div>
+        <div className="flex gap-2">
+          <span className="w-3 h-3 rounded-full bg-cyan-500 shadow-[0_0_10px_rgba(6,182,212,0.5)]"></span>
+          <span className="w-3 h-3 rounded-full bg-purple-500"></span>
+        </div>
       </div>
       
-
+      {/* El área del gráfico */}
+      <div className="flex-1 w-full bg-slate-800/20 rounded-xl border border-dashed border-white/10 flex items-center justify-center">
+        {/* Aquí va tu librería de gráficos (Recharts, Chart.js, etc.) */}
+        <p className="text-slate-600 font-mono text-sm">Contenedor de Gráfico Optimizado</p>
+      </div>
     </div>
-  )
+  );
 }

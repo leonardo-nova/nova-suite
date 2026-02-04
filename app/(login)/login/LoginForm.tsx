@@ -30,7 +30,7 @@ export default function LoginForm() {
 return (
 
     <div className="bg-white p-8 rounded-xl shadow-md">
-      <h2 className="text-2xl font-semibold text-center mb-6">Sign in to your account</h2>
+      <h2 className="text-2xl text-gray-900 font-semibold text-center mb-6">Sign in to your account</h2>
 
       {error && (
         <div className="bg-red-50 text-red-500 p-3 rounded">

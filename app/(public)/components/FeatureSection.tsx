@@ -47,11 +47,11 @@ export default function FeatureSection() {
         {/* Features Section */}
       <div id="features" className="container mx-auto text-center space-y-6 mt-20 ">
         {/** About Us pill */}
-        <div className="inline-block px-4 py-1 border border-black rounded-full text-small text-black">
+        <div className="inline-block px-4 py-1 border border-blue-500 rounded-full text-small text-white/70">
           Features
         </div>
         {/* Section Heading */}
-        <h2 className="lg:text-6xl md:text-4xl text-3xl font-regular text-gray-900 max-w-3xl mx-auto">
+        <h2 className="lg:text-6xl md:text-4xl text-3xl font-regular border-white/10 max-w-3xl mx-auto">
         Powerful Features for Modern CRM Success
         </h2>
       </div>

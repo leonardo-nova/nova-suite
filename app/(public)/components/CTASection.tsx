@@ -12,11 +12,12 @@ interface CTASectionProps {
 export function CTASection({ title, description, primaryButton, secondaryButton }: CTASectionProps) {
   return (
     <motion.section
-      initial={{ opacity: 0, y: 40 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={{ opacity: 0, y: 40,  }}
+      whileInView={{ opacity: 1, y: 0}}
       viewport={{ once: true }}
       className="relative rounded-3xl overflow-hidden"
     >
+   
       {/* Animated gradient background */}
       <div
         className="absolute inset-0"
@@ -40,7 +41,7 @@ export function CTASection({ title, description, primaryButton, secondaryButton 
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2 }}
-          className="mb-6 max-w-3xl mx-auto text-black text-lg"
+          className="mb-6 max-w-3xl mx-auto text-white text-lg"
         >
           {title}
         </motion.h2>

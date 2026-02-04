@@ -1,44 +1,24 @@
-'use client'
-
-import { UserCircle2, Plus } from 'lucide-react'
-
-const projects = [
-  { title: 'Nova Website Redesign', manager: 'Eduardo Fajardo' },
-  { title: 'Client CRM Integration', manager: 'Maria Gomez' },
-  { title: 'Internal Dashboard', manager: 'John Smith' },
-  { title: 'Mobile App Revamp', manager: 'Carla Rivera' },
-  { title: 'AI Assistant Feature', manager: 'Leo Torres' },
-  { title: 'Landing Page A/B Test', manager: 'Anna Silva' },
-  { title: 'SEO Optimization', manager: 'Jake Lin' },
-  { title: 'Backend Refactor', manager: 'Sofia Hernandez' },
-  { title: 'Customer Portal', manager: 'David Lee' },
-  { title: 'Analytics Setup', manager: 'Sara Kim' }
-]
-
-export default function ProjectsList({ className = '' }: { className?: string }) {
+// components/ProjectsList.tsx
+export default function ProjectsList({ className }: { className?: string }) {
   return (
-    <div className={`bg-white p-4 rounded-xl shadow-sm flex flex-col h-full ${className}`}>
-      {/* Header row: Title + Add button */}
-      <div className="flex justify-between items-center mb-3">
-        <h2 className="text-lg font-semibold text-gray-800">Projects</h2>
-        <button className="p-2 rounded-full bg-gray-100 hover:bg-gray-200 transition">
-          <Plus className="w-4 h-4 text-gray-600" />
-        </button>
+    <div className={`glass-panel overflow-hidden ${className}`}>
+      <div className="p-5 border-b border-white/5">
+        <h3 className="text-sm font-bold uppercase tracking-tighter text-slate-300">Proyectos Recientes</h3>
       </div>
-
-      <div className="flex-1 overflow-auto space-y-4  max-h-[400px] scrollbar-thin">
-        {projects.map((project, idx) => (
-          <div key={idx} className="flex items-start gap-3">
-            <div className="w-10 h-10 rounded-full bg-blue-100 flex items-center justify-center text-blue-600">
-              <UserCircle2 className="w-6 h-6" />
+      <div className="divide-y divide-white/5 overflow-y-auto max-h-[400px] scrollbar-hide">
+        {/* Ejemplo de Item de lista */}
+        {[1, 2, 3, 4, 5].map((item) => (
+          <div key={item} className="p-4 hover:bg-white/5 transition-colors flex items-center gap-4 cursor-pointer">
+            <div className="w-10 h-10 rounded-lg bg-gradient-to-br from-cyan-500/20 to-purple-500/20 border border-white/10 flex items-center justify-center text-white font-bold">
+              N{item}
             </div>
             <div>
-              <div className="text-sm font-medium text-gray-900">{project.title}</div>
-              <div className="text-xs text-gray-500">{project.manager}</div>
+              <p className="text-sm font-medium text-white">Nova App v.2.{item}</p>
+              <p className="text-xs text-slate-500">Estado: En desarrollo</p>
             </div>
           </div>
         ))}
       </div>
     </div>
-  )
+  );
 }

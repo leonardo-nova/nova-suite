@@ -21,15 +21,15 @@ export default function HeroSection() {
         <ParticleField />
 
         {/* Geometric Shapes */}
-        <GeometricShape variant="circle" size={400} className="absolute top-20 -left-40" delay={0} />
-        <GeometricShape variant="square" size={250} className="absolute bottom-20 left-1/4" delay={4} />
-
+        <GeometricShape variant="circle" size={900} className="absolute top-20 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" delay={0} />
+        <GeometricShape variant="square" size={950} className="absolute bottom-20 top-1/4 left-1/4" delay={4} />
+      
         {/* Grid overlay */}
         <div 
           className="absolute inset-0 opacity-5"
           style={{
-            backgroundImage: `linear-gradient(rgba(78, 123, 255, 0.5) 1px, transparent 1px),
-                             linear-gradient(90deg, rgba(78, 123, 255, 0.5) 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(rgb(255, 255, 255) 1px, transparent 1px),
+                             linear-gradient(90deg, rgba(175, 188, 227, 0.5) 1px, transparent 1px)`,
             backgroundSize: '100px 100px',
           }}
         />

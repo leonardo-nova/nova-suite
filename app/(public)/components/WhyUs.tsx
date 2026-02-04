@@ -16,11 +16,11 @@ export default function WhySection() {
             className="text-center mb-16"
           >
             {/** About Us pill */}
-            <div className="inline-block px-4 py-1 border border-black rounded-full text-small text-black">
+            <div className="inline-block px-4 py-1 border border-blue-500 rounded-full text-small text-white/70 mb-6">
               <h4>Why Choose Nova IT Solutions</h4>
             </div>
             {/* Section Heading */}
-            <p className="lg:text-6xl md:text-4xl text-3xl font-regular text-gray-900 max-w-3xl mx-auto">
+            <p className="lg:text-6xl md:text-4xl text-3xl font-regular border-blue-500/10 max-w-3xl mx-auto">
           We combine technical excellence with business acumen to deliver solutions that exceed expectations.
             </p>
             

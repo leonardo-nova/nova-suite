@@ -27,10 +27,10 @@ export default function Home() {
         <CaseSection />
         {/* CTA */}
         <section className="py-32 px-6 lg:px-20">
-          <div className="max-w-[1200px] mx-auto">
+          <div className="max-w-[1400px] mx-auto">
             <CTASection
               title="Join Us on This Journey"
-              description="Partner with a team that's committed to your success and passionate about technology innovation."
+              description= "Partner with a team that's committed to your success and passionate about technology innovation."
               primaryButton={{
                 text: 'Work With Us',
                 onClick: () => router.push('/contact'),

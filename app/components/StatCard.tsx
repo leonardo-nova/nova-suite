@@ -1,21 +1,31 @@
-// components/StatCard.tsx
-'use client'
+// components/StatsCards.tsx
+import { FiActivity, FiCheckCircle, FiLayers, FiClock } from 'react-icons/fi'; // O tus iconos preferidos
 
-interface StatCardProps {
-  title: string
-  value: number | string
-  icon?: React.ReactNode
-  className?: string
-}
+export default function StatsCards({ projects, tasks }: any) {
+  const stats = [
+    { label: 'Proyectos', value: projects?.length || 0, icon: <FiLayers />, color: 'text-cyan-400' },
+    { label: 'Tareas', value: tasks?.length || 0, icon: <FiCheckCircle />, color: 'text-purple-400' },
+    // Añade más según necesites
+  ];
 
-export default function StatCard({ title, value, icon, className = '' }: StatCardProps) {
   return (
-    <div className={`bg-white p-10 rounded-xl shadow-sm flex flex-col gap-2 ${className}`}>
-      <div className="flex items-center justify-between">
-        <h3 className="text-sm text-gray-500 font-medium">{title}</h3>
-        {icon && <div className="text-blue-500">{icon}</div>}
-      </div>
-      <p className="text-3xl font-bold text-gray-800">{value}</p>
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 w-full">
+      {stats.map((stat, i) => (
+        <div 
+          key={i} 
+          className="glass-panel glow-border p-5 flex items-center justify-between group transition-all duration-300"
+        >
+          <div>
+            <p className="text-slate-400 text-xs uppercase tracking-widest font-bold">{stat.label}</p>
+            <h3 className="text-3xl font-black text-white mt-1 group-hover:scale-110 transition-transform origin-left">
+              {stat.value}
+            </h3>
+          </div>
+          <div className={`text-2xl p-3 rounded-xl bg-slate-800/50 ${stat.color} border border-white/5`}>
+            {stat.icon}
+          </div>
+        </div>
+      ))}
     </div>
-  )
+  );
 }

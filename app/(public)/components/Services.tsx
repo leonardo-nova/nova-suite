@@ -19,7 +19,7 @@ export default function ServiceSection() {
           >
             
             {/* Section Heading */}
-            <h2 className="md:text-4xl text-3xl font-regular text-gray-900 max-w-5xl mx-auto mb-8">
+            <h2 className="md:text-4xl text-3xl font-regular border-white/10 max-w-5xl mx-auto mb-8">
             Most Software Adds Complexity. We Remove It
             </h2>
 

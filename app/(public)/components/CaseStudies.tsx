@@ -22,7 +22,7 @@ export default function CaseSection() {
               <h4>Success Stories</h4>
             </div>
             {/* Section Heading */}
-            <p className="lg:text-6xl md:text-4xl text-3xl font-regular text-gray-900 max-w-3xl mx-auto">
+            <p className="lg:text-6xl md:text-4xl text-3xl font-regular border-white/10 max-w-3xl mx-auto">
             See how we've helped businesses transform their operations and achieve unprecedented growth.
             </p>
             
